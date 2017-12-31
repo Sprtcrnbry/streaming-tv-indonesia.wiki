@@ -1,1 +1,16 @@
-# **Coming Soon**
+- SCTV
+- Indosiar
+- Ochannel
+- RCTI
+- Trans 7
+- Global TV
+- Metro TV
+- ANTV
+- TVOne
+- MNC TV
+- RTV
+- Trans TV
+- DW
+- iNewsTV
+- Jak TV
+- Kompas TV
